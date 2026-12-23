@@ -83,5 +83,5 @@
 </p>
 
 <p align="center">
-  <sub>Pixel art by Kirokaze · Original <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">GitSkins template</a> by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a></sub>
+  <sub>Pixel art by Kirokaze </sub>
 </p>
