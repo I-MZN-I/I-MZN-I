@@ -13,7 +13,7 @@
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" width="38" alt="" align="middle" />
-  <strong>Hey, I’m Mohammed.</strong> I build web and mobile apps and explore data with Python and R.
+  <strong>Hey, I’m Mohammed Ziyan an AI Dev.</strong> I build ML models, web and mobile apps and explore data with Python and R.
 </p>
 
 <p align="center">
