@@ -1,53 +1,87 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Mohammed Ziyan</h1>
+<!-- Keep the assets folder beside README.md. Edit tool names in the SVG text and the matching alt below. -->
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
-
-## 📊 GitHub Stats & Trophies
 <p align="center">
-  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=i-mzn-i"><img src="https://www.gitskins.com/api/section/stats?username=i-mzn-i&theme=github-dark&mode=dark" alt="i-mzn-i's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=i-mzn-i&theme=nightowl&hide_border=true&cache_seconds=86400" alt="i-mzn-i's GitHub Streak"  />
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/profile-small.svg" />
+    <img src="./assets/profile.svg" width="100%" alt="Mohammed Ziyan • @I-MZN-I" />
+  </picture>
 </p>
 
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=i-mzn-i&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=i-mzn-i&theme=github-dark&mode=dark" alt="Mohammed Ziyan's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=i-mzn-i&theme=github-dark&mode=dark" alt="i-mzn-i's Activity Graph" />
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" width="100%" alt="Pixel art of a developer at a computer by a sunlit window" />
 </p>
 
-## 🛠️ Languages & Tools
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" width="38" alt="" align="middle" />
+  <strong>Hey, I’m Mohammed.</strong> I build web and mobile apps and explore data with Python and R.
+</p>
 
-> ## Programming Languages
-<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/skills-small.svg" />
+    <img src="./assets/skills.svg" width="100%" alt="Languages &amp; Tools" />
+  </picture>
+</p>
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <img src="./assets/languages.svg" width="406" alt="Languages – Python, R, Java, C, TypeScript, JavaScript" />
+  <img src="./assets/frontend.svg" width="406" alt="Web &amp; mobile – React, Next.js, Flutter, HTML, CSS" />
+  <img src="./assets/backend.svg" width="406" alt="Backend &amp; databases – Django, Node.js, MySQL, PostgreSQL" />
+  <img src="./assets/cloud.svg" width="406" alt="Cloud &amp; hosting – Google Cloud, Firebase, Vercel" />
+  <img src="./assets/data.svg" width="406" alt="Data analysis – RStudio, Excel, Jupyter, Anaconda, Google Colab" />
+  <img src="./assets/ai.svg" width="406" alt="AI tools – ChatGPT, Claude, Gemini, Hugging Face" />
+  <img src="./assets/editors.svg" width="406" alt="IDEs &amp; terminal – Visual Studio, Ubuntu Terminal, Google Antigravity" />
+  <img src="./assets/git.svg" width="406" alt="Version control – Git, GitHub" />
+</p>
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/projects-small.svg" />
+    <img src="./assets/projects.svg" width="100%" alt="Projects" />
+  </picture>
+</p>
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <a href="https://github.com/I-MZN-I/Finca"><img src="./assets/finca.svg" width="268" alt="Finca – AI asset management (TypeScript)" /></a>
+  <a href="https://github.com/I-MZN-I/Halt"><img src="./assets/halt.svg" width="268" alt="Halt – Voice phishing detection (Python)" /></a>
+  <a href="https://github.com/I-MZN-I/EstAi"><img src="./assets/estai.svg" width="268" alt="EstAi – AI real estate web app (TypeScript)" /></a>
+</p>
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/activity-small.svg" />
+    <img src="./assets/activity.svg" width="100%" alt="GitHub activity" />
+  </picture>
+</p>
 
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=i-mzn-i&amp;theme=github-dark&amp;mode=dark" alt="My GitHub contribution calendar" width="100%" />
+</p>
 
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Mohammed%20Ziyan" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+<details>
+<summary>View my GitHub stats and streak</summary>
 
-<div align="center">
-  <!---->
-</div>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=i-mzn-i&amp;theme=github-dark&amp;mode=dark" alt="My GitHub stars, contributions, repositories and followers" width="100%" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=i-mzn-i&amp;theme=nightowl&amp;hide_border=true&amp;cache_seconds=86400" alt="My current and longest GitHub contribution streaks" width="495" />
+</p>
+</details>
 
-<p align="center"><sub>Mohammed Ziyan</sub></p>
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/connect-small.svg" />
+    <img src="./assets/connect.svg" width="100%" alt="Connect" />
+  </picture>
+</p>
 
-<p align="center"><sub>Mohammed Ziyan · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=i-mzn-i">GitSkins</a></sub></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohammedziyannoushad"><strong>LinkedIn</strong></a>
+  &nbsp; · &nbsp;
+  <a href="mailto:mohammed.ziyan.275@gmail.com">mohammed.ziyan.275@gmail.com</a>
+</p>
+
+<p align="center">
+  <sub>Pixel art by Kirokaze · Original <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">GitSkins template</a> by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a></sub>
+</p>
